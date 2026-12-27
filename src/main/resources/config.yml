@@ -1,0 +1,5 @@
+# Empty on first install. Configure your actual installed MythicMobs items
+# with /wp add while holding a weapon, or /wp add <exact-mythic-item-id>.
+# Catalog, registered items, claims and tokens are stored in data.yml.
+protect-registered-weapons: true
+keep-claimed-weapons-on-death: true

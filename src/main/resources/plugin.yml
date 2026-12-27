@@ -1,0 +1,19 @@
+name: WeaponVault
+version: 1.0.0
+main: com.weaponvault.WeaponVault
+api-version: '1.20'
+softdepend: [MythicMobs, RealmClasses]
+description: Admin-configurable MythicMobs weapon choice panel with unique one-use claim tokens.
+commands:
+  weapons:
+    description: Open the weapon choice panel.
+    usage: /weapons
+    aliases: [weaponpanel, weaponvault]
+  wp:
+    description: Manage the weapon panel and grant tokens.
+    usage: /wp [add|hide|show|list|ids|token|inspect]
+    permission: weaponvault.admin
+permissions:
+  weaponvault.admin:
+    description: Configure the catalog and issue one-use tokens.
+    default: op
